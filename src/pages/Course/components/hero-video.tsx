@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import Poster from '@/../public/assets/images/course/hero-video-thumbnail.png';
+import Poster from '@/../public/assets/images/course/hero-video-thumbnail.jpg';
 import { HeroVideoStatus } from './hero-video-status';
 
 type HeroVideoProps = {

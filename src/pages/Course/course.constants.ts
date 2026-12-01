@@ -16,8 +16,10 @@ export const COURSE_PRICE = '30,000';
 
 /**
  * Hero preview, sourced from the client's Google Drive upload
- * (drive file 1Zb2ddtlt-r5CwaaZHlCURKsPRR1VygMS). Drive serves it with
- * Content-Disposition: attachment, which browsers block with ORB inside a
- * <video>, so the file is self-hosted here instead.
+ * (drive file 1ni19XjpdbkJEkrjTPAQUNSh3JhpJUzoR, "New web video.mp4").
+ * Drive serves it with Content-Disposition: attachment, which browsers block
+ * with ORB inside a <video>, so the file is self-hosted here instead. The
+ * original is 1924x1080 / 59 MB; this copy is re-encoded to 720p so the hero
+ * stays light on mobile data.
  */
 export const COURSE_HERO_VIDEO_SRC = '/assets/videos/course-hero.mp4';
