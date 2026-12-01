@@ -20,6 +20,8 @@ export const COURSE_PRICE = '30,000';
  * Drive serves it with Content-Disposition: attachment, which browsers block
  * with ORB inside a <video>, so the file is self-hosted here instead. The
  * original is 1924x1080 / 59 MB; this copy is re-encoded to 720p so the hero
- * stays light on mobile data.
+ * stays light on mobile data. The `-v2` suffix is deliberate: vercel.json marks
+ * everything under /assets/videos/ as immutable for a year, so the filename has
+ * to change for returning visitors to receive a new cut.
  */
-export const COURSE_HERO_VIDEO_SRC = '/assets/videos/course-hero.mp4';
+export const COURSE_HERO_VIDEO_SRC = '/assets/videos/course-hero-v2.mp4';
